@@ -100,10 +100,10 @@ Storytelling com dados
 
 ## Relatório interativo no Power BI
 
-[Vendas ao longo do tempo](power-bi/Vendas%20ao%20longo%20do%20tempo.pbip) reúne três páginas com dados fictícios de janeiro de 2022 a dezembro de 2023.
+**Vendas ao longo do tempo** reúne três páginas com dados fictícios de janeiro de 2022 a dezembro de 2023.
 
 - **Visão geral** — faturamento e unidades vendidas por mês, com filtros de mês, loja e categoria.
 - **Categorias e lojas** — faturamento por categoria e unidades por produto, com interação entre os gráficos.
 - **Previsão e avaliação** — horizonte de 90 dias do Prophet e MAE calculado sobre o histórico de ajuste.
 
-O arquivo .pbix já inclui os dados e pode ser aberto sozinho. Para trabalhar com o projeto versionado, clone ou baixe o repositório e abra o arquivo `power-bi/Vendas ao longo do tempo.pbip` no Power BI Desktop, mantendo as duas pastas de definição ao lado dele. Na primeira abertura, clique em **Atualizar** para carregar a base fictícia incorporada ao modelo.
+Abra o arquivo .pbix no Power BI Desktop. Os dados fictícios já estão incluídos.
