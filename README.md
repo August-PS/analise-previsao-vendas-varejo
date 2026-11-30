@@ -1,7 +1,7 @@
     Previsão de Vendas e Faturamento com Facebook Prophet
 
 Este projeto utiliza modelagem de séries temporais com o Facebook Prophet para prever vendas e faturamento de um dataset fictício.
-O objetivo é demonstrar habilidades em ciência de dados, incluindo:
+O objetivo é demonstrar habilidades, incluindo:
 
 Manipulação e limpeza de dados
 
