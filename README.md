@@ -98,6 +98,10 @@ Storytelling com dados
 
 ## Relatório interativo no Power BI
 
-O arquivo [`faturamento.pbix`](projeto%20de%20analise%20de%20series%20temporais/faturamento.pbix) abre no Power BI Desktop e apresenta a evolução mensal do faturamento, faturamento por categoria, unidades vendidas por produto e filtros por período e loja.
+[Vendas ao longo do tempo](power-bi/Vendas%20ao%20longo%20do%20tempo.pbip) reúne três páginas com dados fictícios de janeiro de 2022 a dezembro de 2023.
 
-Para visualizar, baixe o arquivo e abra-o no Power BI Desktop. O relatório usa dados fictícios de vendas deste projeto.
+- **Visão geral** — faturamento e unidades vendidas por mês, com filtros de mês, loja e categoria.
+- **Categorias e lojas** — faturamento por categoria e unidades por produto, com interação entre os gráficos.
+- **Previsão e avaliação** — horizonte de 90 dias do Prophet e MAE calculado sobre o histórico de ajuste.
+
+Para abrir, clone ou baixe o repositório e abra o arquivo `power-bi/Vendas ao longo do tempo.pbip` no Power BI Desktop, mantendo as duas pastas de definição ao lado dele. Na primeira abertura, clique em **Atualizar** para carregar a base fictícia incorporada ao modelo.

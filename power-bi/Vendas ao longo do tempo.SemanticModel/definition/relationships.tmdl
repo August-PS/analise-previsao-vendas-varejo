@@ -1,0 +1,10 @@
+relationship ee8d27cb-a881-4a68-8b22-afb58791d8a2
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Vendas.Data
+	toColumn: LocalDateTable_800b32cc-ae66-4de4-a09d-3a16d3304f0b.Date
+
+relationship e0cb6855-ef80-40c6-aef6-f682bbbffbaf
+	joinOnDateBehavior: datePartOnly
+	fromColumn: Vendas.Mês
+	toColumn: LocalDateTable_2ef395d2-b973-47ab-a1b6-47ef42714f6d.Date
+
