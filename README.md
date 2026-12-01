@@ -1,6 +1,6 @@
-Previsão de Vendas e Faturamento com Facebook Prophet
+# Análise e Previsão de Vendas no Varejo
 
-**[Baixar o relatório Power BI (.pbix)](https://github.com/August-PS/projeto_de_analise_de_series_temporais/raw/refs/heads/main/Vendas%20ao%20longo%20do%20tempo.pbix)** · Abra o arquivo no Power BI Desktop.
+**[Baixar o relatório Power BI (.pbix)](https://github.com/August-PS/analise-previsao-vendas-varejo/raw/refs/heads/main/Vendas%20ao%20longo%20do%20tempo.pbix)** · Abra o arquivo no Power BI Desktop.
 
 Este projeto utiliza modelagem de séries temporais com o Facebook Prophet para prever vendas e faturamento de um dataset fictício.
 O objetivo é demonstrar habilidades, incluindo:
