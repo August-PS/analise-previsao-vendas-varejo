@@ -18,15 +18,7 @@ Comunicação de resultados
 
 ## Resultados visuais
 
-Os dois painéis mostram os totais observados por mês.
-
-![Barras mensais de vendas e faturamento](graficos/historico-mensal.png)
-
-Na previsão de 30 dias, cada ponto representa a média das previsões diárias por registro no
-período indicado. As barras mostram intervalos de previsão de 80% para essas
-médias, calculados a partir das simulações do Prophet.
-
-![Previsão de faturamento por semana com intervalos de previsão](graficos/previsao-faturamento-30-dias.png)
+Os gráficos de histórico e previsão estão incorporados nos notebooks.
 
 [1ª consulta · previsão de 90 dias](projeto%20de%20analise%20de%20series%20temporais/1%C2%B0%20consulta.ipynb)
 · [2ª consulta · previsão de 30 dias](projeto%20de%20analise%20de%20series%20temporais/2%C2%B0%20consulta.ipynb)
